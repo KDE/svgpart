@@ -55,6 +55,7 @@
   <name xml:lang="tr">SVG Görüntüleyicisi KPart’ı</name>
   <name xml:lang="ug">SVG كۆرگۈچ KPart بۆلىكى</name>
   <name xml:lang="uk">KPart для перегляду SVG</name>
+  <name xml:lang="uz">SVG köruvçi KPart</name>
   <name xml:lang="vi">KPart trình xem SVG</name>
   <name xml:lang="zh-CN">SVG 查看器 KPart 组件</name>
   <name xml:lang="zh-TW">SVG 檢視器 KPart</name>
@@ -99,6 +100,7 @@
   <summary xml:lang="sv">Återgiven vy för SVG-filer i programvara som använder KParts</summary>
   <summary xml:lang="tr">SVG dosyalarının KParts kullanan yazılımda sunulmuş görüntüsü</summary>
   <summary xml:lang="uk">Показ обробленого вмісту файлів SVG у програмному забезпеченні із підтримкою KParts</summary>
+  <summary xml:lang="uz">KParts dan foydalanuvçi dasturlarda SVG fayllarni render qilib körsatiş</summary>
   <summary xml:lang="vi">Bộ hiển thị kết xuất các tệp SVG trong các phần mềm dùng KPart</summary>
   <summary xml:lang="zh-CN">在使用 KParts 的软件中渲染显示 SVG 文件</summary>
   <summary xml:lang="zh-TW">提供利用 KParts 的軟體顯示渲染後的 SVG 檔案的功能</summary>
@@ -144,6 +146,7 @@
     <p xml:lang="sv">SVG KPart-visning tillåter program som använder KParts att visa filer med SVG-format i en återgiven vy.</p>
     <p xml:lang="tr">SVG Görüntüleyicisi KPart’ı, KParts kullanan yazılımların SVG dosyalarını işlenmiş bir görünümde sunmasına olanak tanır.</p>
     <p xml:lang="uk">Модуль перегляду даних SVG надає змогу переглядати оброблений вміст файлів SVG у будь-якому програмному забезпеченні із підтримкою KParts.</p>
+    <p xml:lang="uz">SVG köruvçi KPart KParts dan foydalanuvçi dasturlarga SVG fayllarni render qilingan körinişda aks ettiriş imkonini beradi.</p>
     <p xml:lang="vi">KPart trình xem SVG cho phép các phần mềm dùng KPart có thể hiển thị tệp SVG trong một khung xem kết xuất.</p>
     <p xml:lang="zh-CN">SVG 查看器 KPart 组件让使用 KParts 的软件能够在一个视图中显示渲染后的 SVG 文件。</p>
     <p xml:lang="zh-TW">SVG 檢視器這個 KPart 讓利用 KPart 的軟體能夠渲染並顯示 SVG 格式的檔案。</p>
